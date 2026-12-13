@@ -31,7 +31,7 @@
 
 ## 🎬 The situation
 
-<p align="center"><img src="assets/gifs/situation.gif?v=f7b69b89" width="300" alt="Traffic switching from a failed primary database to its standby"></p>
+<p align="center"><img src="assets/gifs/situation.gif?v=12071556" width="300" alt="Traffic switching from a failed primary database to its standby"></p>
 
 Every short link lives in one PostgreSQL database on one machine. If that machine or its building fails, Clippy is down, and a lost disk loses every link. **Multi-AZ** keeps a second copy in another data center (an *availability zone*) and switches to it by itself. Today is a **game day**: a rehearsal where you cause the failure while it is cheap and nobody is hurt.
 
